@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Mami 💖</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: cursive;
+  background: linear-gradient(135deg, #ffd6e0, #fff0f5);
+  overflow: hidden;
+}
+
+.card {
+  width: 90%;
+  max-width: 400px;
+  background: rgba(255,255,255,0.3);
+  padding: 25px;
+  border-radius: 25px;
+  backdrop-filter: blur(15px);
+  text-align: center;
+  animation: fade 1s ease;
+}
+
+h1 { font-size: 26px; }
+p { font-size: 18px; }
+
+button {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background: #ff85a2;
+  color: white;
+}
+
+@keyframes fade {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1;}
+}
+
+/* hearts */
+.heart {
+  position: fixed;
+  color: pink;
+  animation: float 5s linear infinite;
+}
+
+@keyframes float {
+  from {transform: translateY(100vh);}
+  to {transform: translateY(-10vh);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>🎂 Happy Birthday Mami 💖</h1>
+  <p id="text">Click below 🎁</p>
+  <button onclick="next()">Next ➡️</button>
+</div>
+
+<audio autoplay loop>
+  <source src="https://www.learningcontainer.com/wp-content/uploads/2020/02/Kalimba.mp3">
+</audio>
+
+<script>
+let messages = [
+"Shayad thodi si ladai ho gayi thi... ",
+"Par aap mere liye hamesha special ho 💕",
+"Main kabhi kabhi gussa ho jati hoon...",
+"But I really love you so much 💗",
+"Aap meri best Mami ho ✨",
+"Happy
